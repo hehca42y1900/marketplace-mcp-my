@@ -4011,7 +4011,7 @@ endpoints:
   path: /v1/seller-actions/create/discount-with-condition
   scope: seller
   safety: write
-  summary: Создать акцию с механикой «Скидка от суммы заказа»
+  summary: Создать акцию с механикой «Скидка от суммы заказа» [с 17.12.2026 Ozon отключает эту механику, новые акции создать нельзя — со слов https://t.me/wildbox_news/1284; поведение API не проверено]
   doc: ''
   pagination: none
 - operation_id: ozon_post_v1_seller_actions_create_installment
@@ -4031,7 +4031,7 @@ endpoints:
   path: /v1/seller-actions/create/multi-level-discount
   scope: seller
   safety: write
-  summary: Создать акцию с механикой «Многоуровневая скидка от суммы»
+  summary: Создать акцию с механикой «Многоуровневая скидка от суммы» [с 17.12.2026 Ozon отключает эту механику, новые акции создать нельзя — со слов https://t.me/wildbox_news/1284; поведение API не проверено]
   doc: ''
   pagination: none
 - operation_id: ozon_post_v1_seller_actions_create_voucher
@@ -4061,7 +4061,7 @@ endpoints:
   path: /v1/seller-actions/update/discount-with-condition
   scope: seller
   safety: write
-  summary: Обновить акцию с механикой «Скидка от суммы заказа»
+  summary: Обновить акцию с механикой «Скидка от суммы заказа» [с 17.12.2026 Ozon отключает эту механику, новые акции создать нельзя — со слов https://t.me/wildbox_news/1284; поведение API не проверено]
   doc: ''
   pagination: none
 - operation_id: ozon_post_v1_seller_actions_update_installment
@@ -4081,7 +4081,7 @@ endpoints:
   path: /v1/seller-actions/update/multi-level-discount
   scope: seller
   safety: write
-  summary: Обновить акцию с механикой «Многоуровневая скидка от суммы»
+  summary: Обновить акцию с механикой «Многоуровневая скидка от суммы» [с 17.12.2026 Ozon отключает эту механику, новые акции создать нельзя — со слов https://t.me/wildbox_news/1284; поведение API не проверено]
   doc: ''
   pagination: none
 - operation_id: ozon_post_v1_seller_actions_update_voucher
