@@ -1158,7 +1158,7 @@ endpoints:
   path: /api/v3/supplies/{supplyId}/deliver
   scope: marketplace
   safety: write
-  summary: Передать поставку в доставку
+  summary: 'Передать поставку в доставку (с 15.12.2026: 409 SupplyNeedBoxes для ПВЗ без грузомест; 409 WaybillRequired для ТК без проверенного ID ЭТрН)'
   doc: ''
   pagination: none
 - operation_id: wb_get_api_supplies_supplyid_barcode
@@ -1189,7 +1189,7 @@ endpoints:
   path: /api/v3/supplies/{supplyId}/trbx
   scope: marketplace
   safety: write
-  summary: Добавить грузоместа к поставке
+  summary: 'Добавить грузоместа к поставке (с 18.12.2026 для ПВЗ: сначала заказы, потом грузоместа; макс. грузомест — вдвое меньше числа заказов, при превышении 409 FailedToAddSupplyTrbx)'
   doc: ''
   items_path: trbxIds
   pagination: none
@@ -2179,7 +2179,7 @@ endpoints:
   path: /adv/v3/fullstats
   scope: promotion
   safety: read
-  summary: Статистика кампаний
+  summary: 'Статистика кампаний (устаревает: с 08.02.2027 WB отключает GET /adv/v3/fullstats; замена — GET /api/advert/v4/fullstats)'
   doc: ''
   pagination: none
 - operation_id: wb_post_adv_stats
@@ -2189,7 +2189,7 @@ endpoints:
   path: /adv/v1/stats
   scope: promotion
   safety: read
-  summary: Статистика медиакампаний
+  summary: 'Статистика медиакампаний (устаревает: с 15.02.2027 WB отключает POST /adv/v1/stats; замена — POST /advert/v1/media/campaigns|groups|creatives/stats)'
   doc: ''
   pagination: none
 - operation_id: wb_get_api_calendar_promotions
